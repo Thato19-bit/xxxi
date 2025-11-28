@@ -1,0 +1,20 @@
+{
+  "name": "careerguidanceplatform-root",
+  "private": true,
+  "workspaces": [
+    "Careerguidanceplatformdevelopment-main"
+  ],
+  "scripts": {
+    "dev": "cd Careerguidanceplatformdevelopment-main && npm run dev",
+    "build": "cd Careerguidanceplatformdevelopment-main && npm run build",
+    "install:nested": "cd Careerguidanceplatformdevelopment-main && npm install"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.6",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
